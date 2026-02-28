@@ -1,0 +1,18 @@
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+
+# LangChain ecosystem (compatible)
+langchain==0.1.20
+langchain-community==0.0.38
+langchain-core>=0.1.31,<0.2.0
+langsmith>=0.1.0,<0.2.0
+langgraph==0.0.37
+langchain-google-genai==1.0.1
+
+# Google GenAI compatibility
+google-generativeai>=0.4.1,<0.5.0
+
+sqlalchemy==2.0.23
+python-dotenv==1.0.0
+pandas==2.1.3

@@ -1,0 +1,99 @@
+:root {
+    --bg: #f7fbff;
+    --card: #fff;
+    --accent: #0f62fe;
+    --muted: #6b7280
+}
+
+body {
+    font-family: Inter, system-ui, Segoe UI, Roboto, Arial;
+    margin: 0;
+    background: var(--bg);
+    color: #031024
+}
+
+.container {
+    max-width: 980px;
+    margin: 36px auto;
+    padding: 0 18px
+}
+
+h1 {
+    font-size: 22px;
+    margin-bottom: 6px
+}
+
+.muted {
+    color: var(--muted)
+}
+
+.card {
+    background: var(--card);
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid #e6eef8;
+    margin-top: 12px
+}
+
+textarea {
+    width: 100%;
+    min-height: 96px;
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 8px;
+    border: 1px solid #e6eef8
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+    align-items: center
+}
+
+button {
+    background: var(--accent);
+    color: #fff;
+    border: 0;
+    padding: 10px 14px;
+    border-radius: 8px;
+    cursor: pointer
+}
+
+button.secondary {
+    background: #e6eef8;
+    color: #031024
+}
+
+.spinner {
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    border: 3px solid #e6eef8;
+    border-top-color: #0336a6;
+    border-radius: 50%;
+    animation: spin 1s linear infinite
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg)
+    }
+}
+
+pre {
+    white-space: pre-wrap;
+    background: #0b1220;
+    color: #d1fae5;
+    padding: 10px;
+    border-radius: 8px;
+    overflow: auto
+}
+
+.error {
+    border-left: 4px solid #ef4444
+}
+
+.result h3 {
+    margin-top: 0
+}
